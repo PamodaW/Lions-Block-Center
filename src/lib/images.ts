@@ -1,16 +1,14 @@
 // Client photos live in /public/images.
-const i = (n: number) => `/images/photo-${n}.webp`;
-
 export const images = {
   hero: "/images/cabana-hero.webp",
-  cabana: i(20),
-  aluminium: i(22),
-  about: i(23),
+  cabana: "/images/cabana-interior.jpg",
+  aluminium: "/images/aluminium-window-trim.jpg",
+  about: "/images/cabana-craft-detail.jpg",
   projects: [
-    { src: i(20), alt: "A-frame cabana in the forest", tag: "Cabana" },
-    { src: i(22), alt: "Welding an aluminium frame", tag: "Aluminium" },
-    { src: i(21), alt: "Cabana on a hillside", tag: "Cabana" },
-    { src: i(24), alt: "Steel frame going up", tag: "Steel framing" },
-    { src: i(23), alt: "Fitting a steel frame", tag: "Steel framing" },
+    { src: "/images/cabana-forest-canopy.jpg", alt: "A-frame cabana roofline framed by forest canopy", tag: "Cabana" },
+    { src: "/images/welding.jpg", alt: "Welder joining steel frame members on a hillside cabana site", tag: "Aluminium" },
+    { src: "/images/cabana-sky-peak.jpg", alt: "A-frame cabana gable peak against a cloudy sky", tag: "Cabana" },
+    { src: "/images/steel-frame.jpg", alt: "Steel frame being raised on a hillside cabana site", tag: "Steel framing" },
+    { src: "/images/aluminium-balcony.jpg", alt: "Black metal balcony railing beside a glass wall overlooking the forest", tag: "Aluminium" },
   ],
 };
