@@ -23,7 +23,7 @@ export const services: Service[] = [
     items: ["Concept & Quote Creation", "Structure & roofing", "Finishes & landscaping"],
     cta: "Plan a cabana",
     image: images.cabana,
-    imageAlt: "Cabana under construction",
+    imageAlt: "Interior of an A-frame cabana with warm bulb lighting and a view of the trees through the gable",
   },
   {
     slug: "aluminium-fabrication",
@@ -35,7 +35,7 @@ export const services: Service[] = [
     items: ["Windows & doors", "Partitions & railings", "Custom structures"],
     cta: "Get a fabrication quote",
     image: images.aluminium,
-    imageAlt: "Aluminium window and door frames",
+    imageAlt: "Black aluminium window frame set into a glass gable above a terracotta wall",
   },
 ];
 

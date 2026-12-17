@@ -8,7 +8,7 @@ export function AboutSection() {
     <section className="block about" id="about">
       <div className="wrap">
         <div className="about-img frame">
-          <Image src={images.about} alt="Our workshop" fill sizes="(max-width: 900px) 100vw, 560px" />
+          <Image src={images.about} alt="Dark metal roof and glass gable of a cabana against the sky" fill sizes="(max-width: 900px) 100vw, 560px" />
         </div>
         <div>
           <p className="eyebrow"><T>About us</T></p>
