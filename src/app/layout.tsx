@@ -12,6 +12,9 @@ const display = Barlow_Condensed({ variable: "--font-display", subsets: ["latin"
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
+  verification: {
+    google: "FmJyK-wU0F7vt5NrLN4SJMCfmFUhsQ4WbHVfsvqXKgQ",
+  },
   title: {
     default: `${site.name} | Cabana Design & Build · Aluminium Fabrication`,
     template: `%s | ${site.name}`,
