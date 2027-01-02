@@ -105,6 +105,23 @@ nav ul{display:flex;gap:36px;list-style:none;font-size:14px;font-weight:500;lett
 .site-footer{background:var(--dark);padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
 .site-footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
+.careers-hero{min-height:440px;padding:150px 0 90px;display:flex;align-items:center;background:var(--dark)}
+.careers-hero h1{max-width:850px;font-size:clamp(54px,8vw,104px);margin-bottom:24px}
+.careers-hero .lead{max-width:640px;margin-bottom:0}
+.careers-list .head{margin-bottom:36px}
+.career-card{max-width:900px;background:var(--bg2);border-top:5px solid var(--accent);padding:clamp(24px,5vw,52px)}
+.career-card-heading{display:flex;justify-content:space-between;align-items:center;gap:24px}
+.career-card .num{font-size:14px}
+.career-card h3{font-size:clamp(42px,6vw,68px)}
+.career-pay{background:var(--accent);color:var(--accent-ink);padding:10px 16px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.career-description{max-width:650px;color:var(--muted);font-size:17px;margin:28px 0}
+.career-details{display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.career-details span{color:var(--muted)}
+.career-details strong{color:var(--accent)}
+.career-apply{padding-top:30px}
+.career-apply p{color:var(--muted);margin-bottom:20px}
+.career-actions{display:flex;gap:14px;flex-wrap:wrap}
+
 @media(max-width:900px){
  .wrap{padding:0 22px}
  nav{position:fixed;inset:0;background:var(--dark);display:none;align-items:center;justify-content:center}
@@ -135,6 +152,8 @@ nav ul{display:flex;gap:36px;list-style:none;font-size:14px;font-weight:500;lett
  .about .wrap{gap:28px}.about-img{aspect-ratio:4/3}.about .lead{margin:16px 0 24px}
  .cta .wrap{gap:36px}.cta h2{margin-bottom:28px}.sketch{max-width:300px}
  .site-footer{padding:28px 0}.site-footer .wrap{flex-direction:column;align-items:center;text-align:center;gap:10px}
+ .careers-hero{min-height:0;padding:132px 0 64px}
+ .career-card-heading{align-items:flex-start;flex-direction:column}
  .grid>*{height:240px!important}
 }
 @media(max-width:520px){
@@ -145,6 +164,8 @@ nav ul{display:flex;gap:36px;list-style:none;font-size:14px;font-weight:500;lett
  .btn{padding:14px 20px;font-size:13px}
  .logo{font-size:21px;white-space:nowrap}.menu-btn{margin-left:10px;font-size:14px}.lang-btn{padding:5px 10px}
  .hero .actions{flex-direction:column}
+ .career-actions{flex-direction:column}
+ .career-actions .btn{width:100%}
 }
 @media(max-width:360px){.logo{font-size:17px;letter-spacing:.03em}.lang-btn{font-size:11px;padding:4px 8px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
