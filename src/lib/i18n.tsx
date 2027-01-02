@@ -11,6 +11,7 @@ const si: Record<string, string> = {
   Projects: "නිමකල ව්‍යාපෘති",
   Process: "ක්‍රියාපටිපාටිය",
   About: "අප ගැන",
+  Careers: "රැකියා අවස්ථා",
   Contact: "සම්බන්ධ වන්න",
   Menu: "මෙනුව",
   Close: "වසන්න",
@@ -93,6 +94,24 @@ const si: Record<string, string> = {
   
   // footer
   "Address · Email — to be added": "ලිපිනය · විද්‍යුත් තැපෑල — ළඟදීම ඇතුළත් කෙරේ",
+
+  // careers
+  "Join our team": "අපගේ කණ්ඩායමට එක්වන්න",
+  "Build your career with us.": "අප සමඟ ඔබේ වෘත්තීය ගමන ගොඩනඟන්න.",
+  "We’re looking for people who take pride in making strong, reliable work. Explore our current opening below.":
+    "ශක්තිමත් සහ විශ්වාසදායක නිර්මාණ කිරීමට ආඩම්බර වන පුද්ගලයින් අපි සොයන්නෙමු. අපගේ වත්මන් රැකියා අවස්ථාව පහතින් බලන්න.",
+  "Current opening": "වත්මන් රැකියා අවස්ථාව",
+  "Open position": "විවෘත රැකියා අවස්ථාව",
+  Welder: "වෙල්ඩර්",
+  "Daily payment": "දිනපතා ගෙවීම්",
+  "We’re hiring a welder to support our steel fabrication and construction work. If you’re interested, get in touch to discuss the role and your experience.":
+    "අපගේ වානේ නිෂ්පාදන සහ ඉදිකිරීම් කටයුතු සඳහා සහාය වීමට වෙල්ඩර්වරයෙකු බඳවා ගනිමු. ඔබ කැමති නම්, රැකියාව සහ ඔබේ පළපුරුද්ද පිළිබඳව සාකච්ඡා කිරීමට අප හා සම්බන්ධ වන්න.",
+  "Pay schedule": "ගෙවීම් කාලසටහන",
+  "Paid day to day": "දිනෙන් දින ගෙවීම්",
+  "Interested in this position? Call or email us to apply.":
+    "මෙම රැකියා අවස්ථාවට කැමතිද? අයදුම් කිරීමට අපට ඇමතුමක් හෝ විද්‍යුත් තැපෑලක් එවන්න.",
+  "Call about this job →": "මෙම රැකියාව ගැන අමතන්න →",
+  "Email your application →": "ඔබගේ අයදුම්පත විද්‍යුත් තැපෑලෙන් එවන්න →",
 };
 
 type Ctx = { lang: Lang; setLang: (l: Lang) => void };
